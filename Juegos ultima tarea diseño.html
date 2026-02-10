@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto de Grado - IA en la Vida Cotidiana</title>
+    <style>
+        :root {
+            --azul-primario: #1e3a5f;
+            --azul-secundario: #3498db;
+            --fondo: #f8f9fa;
+            --texto: #2c3e50;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: var(--fondo);
+            color: var(--texto);
+        }
+
+        header {
+            background-color: var(--azul-primario);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+            border-bottom: 5px solid var(--azul-secundario);
+        }
+
+        .barra-navegacion {
+            background-color: #2c3e50;
+            padding: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        button {
+            padding: 10px 15px;
+            background: var(--azul-secundario);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 0.85rem;
+        }
+
+        button:hover { background: #2980b9; }
+
+        section {
+            display: none;
+            max-width: 1000px;
+            margin: 30px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        section.activa { display: block; }
+
+        h2 { color: var(--azul-primario); border-bottom: 2px solid var(--azul-secundario); }
+        h3 { color: var(--azul-secundario); margin-top: 25px; }
+        
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.9rem; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #f2f2f2; }
+
+        .glosario-termino { font-weight: bold; color: var(--azul-primario); }
+        footer { background: var(--azul-primario); color: white; text-align: center; padding: 20px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h3>UNIDAD EDUCATIVA FISCAL “DOLORES SUCRE”</h3>
+    <h1>PROYECTO DE GRADO</h1>
+    <p>Previa a la Obtención del Título de Bachiller Técnico en TIC: “Informática”</p>
+    <p><strong>Aplicaciones Prácticas De La Inteligencia Artificial En La Vida Cotidiana. Un Enfoque Educativo Para Estudiantes de Bachillerato</strong></p>
+</header>
+
+<nav class="barra-navegacion">
+    <button onclick="ver('resumen')">RESUMEN</button>
+    <button onclick="ver('introduccion')">INTRODUCCIÓN</button>
+    <button onclick="ver('memoria')">MEMORIA DESCRIPTIVA</button>
+    <button onclick="ver('tecnica')">DESCRIPCIÓN TÉCNICA</button>
+    <button onclick="ver('glosario')">GLOSARIO</button>
+    <button onclick="ver('cronograma')">CRONOGRAMA</button>
+    <button onclick="ver('conclusiones')">CONCLUSIONES/REC</button>
+    <button onclick="ver('autores')">AUTORES</button>
+</nav>
+
+<section id="resumen" class="activa">
+    <h2>Resumen Ejecutivo</h2>
+    <p>Este proyecto propone un programa educativo el cual introduce a estudiantes de bachillerato en las aplicaciones prácticas de la IA en la vida cotidiana, promoviendo un aprendizaje activo, colaborativo, multidisciplinario y basado en evidencia.</p>
+    <p>A través de actividades prácticas inmersivas, proyectos innovadores, talleres éticos profundos y evaluaciones reflexivas integrales, explorar de manera detallada cómo la IA influye en dominios cotidianos como la salud (monitoreo personalizado con wearables como Fitbit que usan machine learning para predecir riesgos cardíacos), el entretenimiento (recomendaciones algorítmicas en plataformas como Netflix o Spotify), el transporte (optimización de rutas en apps como Waze o Uber) y la educación (aprendizaje adaptativo en Duolingo o Khan Academy)[cite: 4].</p>
+    <p>La implementación exitosa de la IA en el ámbito educativo puede mejorar significativamente la enseñanza y el aprendizaje, personalizando las experiencias de los estudiantes, automatizando tareas administrativas y facilitando el acceso a recursos educativos de alta calidad[cite: 6].</p>
+    <p>En Ecuador, existe un creciente interés en la IA educativa, aunque hay pocos estudios que analicen específicamente su impacto en el desempeño académico de bachillerato en el país[cite: 14, 15]. Se busca capacitar a los estudiantes en la identificación, creación y evaluación crítica de estas aplicaciones[cite: 16].</p>
+</section>
+
+<section id="introduccion">
+    <h2>Introducción</h2>
+    <p>Este proyecto capacita a jóvenes estudiantes de Bachillerato en usos accesibles de la IA, fomentando competencias digitales éticas y prácticas[cite: 21]. La inteligencia artificial se ha impregnado en la vida cotidiana de manera sutil pero profunda, desde asistentes virtuales como Siri o Alexa hasta sistemas de recomendación que personalizan el entretenimiento[cite: 21, 22].</p>
+    <p>Entender estas aplicaciones prepara a los estudiantes para un mundo laboral donde, según la OECD, para 2025 el 85-90% de los empleos requerirán habilidades relacionadas con la IA y la alfabetización digital[cite: 23]. El objetivo principal es que los estudiantes no solo consuman tecnología de manera pasiva, sino que la analicen, critiquen y apliquen de forma responsable[cite: 26].</p>
+    </section>
+
+<section id="memoria">
+    <h2>Memoria Descriptiva - Descripción General</h2>
+    <h3>¿Qué es la Inteligencia Artificial y cuál es su origen?</h3>
+    <p>Es un área de la informática que busca crear máquinas capaces de simular la inteligencia humana, permitiendo a los sistemas interactuar con el entorno y aprender de experiencias pasadas[cite: 34, 35]. Utiliza tecnologías como el procesamiento del lenguaje natural (PLN), el reconocimiento de voz y el aprendizaje automático[cite: 36].</p>
+    <p><strong>Historia:</strong> A principios del siglo XX, Alan Turing propuso la "máquina universal"[cite: 40]. En 1950, John McCarthy acuñó el término "Inteligencia Artificial"[cite: 43]. Desde 1980 comenzó a aplicarse comercialmente y hoy es una tecnología transformadora en salud, entretenimiento y seguridad[cite: 46, 49].</p>
+    <h3>Usos Cotidianos detallados:</h3>
+    <ul>
+        <li><strong>Asistentes Virtuales:</strong> Siri, Alexa y Google Assistant para interacción natural[cite: 56].</li>
+        <li><strong>Redes Sociales:</strong> Recomendaciones personalizadas analizando datos de usuarios[cite: 58].</li>
+        <li><strong>Medicina:</strong> Diagnósticos rápidos analizando imágenes médicas[cite: 59].</li>
+        <li><strong>Seguridad:</strong> Análisis de patrones para detectar actividades sospechosas[cite: 61].</li>
+    </ul>
+</section>
+
+<section id="tecnica">
+    <h2>Descripción Técnica de la Plataforma</h2>
+    <p>Se diseñó bajo un enfoque educativo utilizando:</p>
+    <ul>
+        <li><strong>HTML:</strong> Como esqueleto estructural para organizar contenidos[cite: 90, 91].</li>
+        <li><strong>CSS:</strong> Para personalizar colores, animaciones y asegurar una experiencia visual atractiva[cite: 92].</li>
+        <li><strong>JavaScript:</strong> Para manejar interacciones dinámicas y talleres[cite: 93].</li>
+    </ul>
+    <h3>Módulos de la Web:</h3>
+    <ol>
+        <li><strong>Módulo 1:</strong> Inicio y Presentación atractiva[cite: 95].</li>
+        <li><strong>Módulo 2:</strong> Aplicaciones Prácticas con fichas informativas por sectores[cite: 97, 100].</li>
+        <li><strong>Módulo 3:</strong> Ética y Futuro, abordando sesgos y privacidad[cite: 102, 103].</li>
+        <li><strong>Módulo 4:</strong> Evaluación mediante cuestionarios con retroalimentación inmediata[cite: 105, 106].</li>
+        <li><strong>Módulo 5:</strong> Glosario interactivo[cite: 108].</li>
+    </ol>
+</section>
+
+<section id="etica">
+    <h2>Efectos Negativos y Ética</h2>
+    <ul>
+        <li><strong>Desempleo tecnológico:</strong> Reemplazo de trabajos humanos por automatización[cite: 71, 72].</li>
+        <li><strong>Brecha digital:</strong> Acceso desigual a la tecnología que amplía desigualdades[cite: 75, 76].</li>
+        <li><strong>Sesgos y discriminación:</strong> Perpetuación de prejuicios si los datos de entrenamiento están sesgados[cite: 77].</li>
+        <li><strong>Privacidad:</strong> Riesgos por el uso de grandes cantidades de datos personales[cite: 79].</li>
+        <li><strong>Dependencia excesiva:</strong> Pérdida de capacidades humanas por confiar demasiado en la IA[cite: 81].</li>
+    </ul>
+</section>
+
+<section id="glosario">
+    <h2>Glosario de Términos</h2>
+    <p><span class="glosario-termino">Machine learning:</span> Rama de la IA que permite a las máquinas aprender de datos sin programación explícita[cite: 118].</p>
+    <p><span class="glosario-termino">OCR:</span> Tecnología que extrae texto de imágenes para convertirlo en editable[cite: 120].</p>
+    <p><span class="glosario-termino">Sesgo:</span> Tendencia sistemática que desvía el juicio hacia resultados injustos[cite: 121].</p>
+    <p><span class="glosario-termino">Wearables:</span> Dispositivos electrónicos usados en el cuerpo, como relojes inteligentes.</p>
+    <p><span class="glosario-termino">Wireframe:</span> Representación visual de la experiencia de usuario antes de codificar[cite: 126, 127].</p>
+</section>
+
+<section id="cronograma">
+    <h2>Cronograma de Actividades (2025)</h2>
+    <table>
+        <tr><th>Actividad</th><th>Inicio</th><th>Fin</th></tr>
+        <tr><td>Definición del tema</td><td>14 Jul</td><td>19 Jul</td></tr>
+        <tr><td>Investigación y Datos</td><td>20 Jul</td><td>29 Jul</td></tr>
+        <tr><td>Diseño de estructura web</td><td>9 Ago</td><td>17 Ago</td></tr>
+        <tr><td>Desarrollo esqueleto HTML</td><td>22 Ago</td><td>28 Ago</td></tr>
+        <tr><td>Integración de contenidos</td><td>1 Sep</td><td>5 Sep</td></tr>
+        <tr><td>Pruebas de funcionalidad</td><td>22 Sep</td><td>29 Sep</td></tr>
+        <tr><td>Publicación del sitio web</td><td>15 Oct</td><td>17 Oct</td></tr>
+    </table>
+</section>
+
+<section id="conclusiones">
+    <h2>Conclusiones y Recomendaciones</h2>
+    <h3>Conclusiones:</h3>
+    <p>La IA transforma vidas personal y laboralmente, pero plantea desafíos éticos que requieren gestión adecuada[cite: 147, 152]. Es una "prótesis cognitiva" que expande los límites de lo que significa ser humano[cite: 155, 157].</p>
+    <h3>Recomendaciones:</h3>
+    <p>La IA no debe sustituir tu pensamiento crítico; úsala para entender mejor, no para pensar menos[cite: 161]. Se recomienda usarla como técnica de estudio, pidiéndole que actúe como "profesor exigente" para exámenes sorpresa o simulador de entrevistas[cite: 162, 164].</p>
+</section>
+
+<section id="autores">
+    <h2>Información del Proyecto</h2>
+    <p><strong>Autores:</strong><br>
+    Baque Ramos Justin Jeremy<br>
+    Briones Cabeza Isaías Daniel<br>
+    Cabrera Macias Javier Ufredo </p>
+    <p><strong>Docentes Asesores:</strong><br>
+    Lcda. Betsy Chávez Hunter<br>
+    Msc. Jaime Ávila Dueñas </p>
+    <p><strong>Módulo formativo:</strong> Diseño web - Sistema Operativo y Redes.</p>
+</section>
+
+<footer>
+    <p>© 2025-2026 | Guayaquil-Ecuador</p>
+    <p>Unidad Educativa Fiscal “Dolores Sucre”</p>
+</footer>
+
+<script>
+    function ver(id) {
+        document.querySelectorAll('section').forEach(s => s.classList.remove('activa'));
+        document.getElementById(id).classList.add('activa');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
